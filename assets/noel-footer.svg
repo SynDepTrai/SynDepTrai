@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-label="Christmas Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1F2E"/>
+      <stop offset="50%" stop-color="#113838"/>
+      <stop offset="100%" stop-color="#0B1F2E"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="900" height="72" rx="12"/>
+    </clipPath>
+    <style>
+      .tw1 { animation: tw 2.2s ease-in-out infinite; }
+      .tw2 { animation: tw 2.6s ease-in-out 0.8s infinite; }
+      .tw3 { animation: tw 2.4s ease-in-out 1.5s infinite; }
+      @keyframes tw { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="72" fill="url(#footBg)"/>
+    <path d="M 0,56 Q 225,40 450,54 T 900,52 L 900,72 L 0,72 Z" fill="#F1F5F9" opacity="0.14"/>
+    <circle cx="80"  cy="24" r="2.5" fill="#FBBF24" class="tw1"/>
+    <circle cx="150" cy="46" r="2"   fill="#EF4444" class="tw2"/>
+    <circle cx="220" cy="20" r="2"   fill="#34D399" class="tw3"/>
+    <circle cx="680" cy="22" r="2"   fill="#34D399" class="tw2"/>
+    <circle cx="750" cy="44" r="2"   fill="#EF4444" class="tw3"/>
+    <circle cx="820" cy="24" r="2.5" fill="#FBBF24" class="tw1"/>
+    <text x="450" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#FEF3C7" letter-spacing="0.4">
+      🎄  Warm Wishes &amp; Happy Holidays — Thanks for visiting my GitHub!  ❄️
+    </text>
+    <rect x="0.75" y="0.75" width="898.5" height="70.5" rx="11.5" fill="none" stroke="#FBBF24" stroke-opacity="0.25" stroke-width="1.2"/>
+  </g>
+</svg>
